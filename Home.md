@@ -1,0 +1,2 @@
+Welcome to the Ganesht wiki!
+This documentation only explains how to configure Counter Scales on a Windows 2012 R2 (64-bit) server. If OS architecture is 32-bit then the Chef run will 'raise' an error and stop.
