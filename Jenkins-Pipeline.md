@@ -19,7 +19,7 @@ _**Jenkins Pipeline Concepts**_
 
 `**Stage**`----- A stage block contains a series of steps in a pipeline. That is, the build, test, and deploy processes all come together in a stage. Generally, a stage block is used to visualize the Jenkins pipeline process.
 
-_### **Where we have used:**_
+_**Where we have used:**_
 
 We have used Jenkins pipeline for the below process
 
