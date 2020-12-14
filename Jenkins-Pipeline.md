@@ -26,6 +26,9 @@ We have used Jenkins pipeline for the below process
 [ CBO server build pipeline](https://github.com/ganeshjarugu/Ganesht/wiki/Test-jenkins)
 
 Migration pipeline
+
 New store build pipeline
+
 DR pipeline
+
 Rollback
