@@ -25,10 +25,10 @@ We have used Jenkins pipeline for the below process
 
 [ CBO server build pipeline](https://github.com/ganeshjarugu/Ganesht/wiki/Test-jenkins)
 
-Migration pipeline
+* Migration pipeline
 
-New store build pipeline
+* New store build pipeline
 
-DR pipeline
+* DR pipeline
 
-Rollback
+* Rollback
