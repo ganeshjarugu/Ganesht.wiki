@@ -9,7 +9,7 @@ Automated Build
 - [Store Platform Server (SPS)](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Store-Platform-Server-(SPS))
 - [Automated Build Pipelines](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Jenkins-Pipelines)
   - [Jenkins-Pipelines](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Jenkins-Pipelines)
-    -  [Main-Page](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Jenkins-Pipelines)
+    - [Main-Page](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Jenkins-Pipelines)
 
 
 - [Configuration management with Chef](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Configuration-Management)
