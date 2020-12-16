@@ -8,7 +8,7 @@ Automated Build
 - [VM Templates](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Templates)
 - [Store Platform Server (SPS)](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Store-Platform-Server-(SPS))
 - [Automated Build Pipelines](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Jenkins-Pipelines)
-  - [Jenkins-Pipelines](https://github.com/settings/emails)
+  - [Jenkins-Pipelines]
     -  [Main-Page](https://github.com/settings/emails)
 
 
