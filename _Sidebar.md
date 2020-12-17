@@ -14,7 +14,7 @@ Automated Build
 
 - [Configuration management with Chef](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Configuration-Management)
 - [Software DR](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Software-DR)
-- [New Store](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/New-Stores)
+- [New Store]()
 
 Chef cookbooks
 - [Role cookbook](https://github.dev.global.tesco.org/InStoreServer/tesco_rc_iss_app_a/wiki/Role-cookbook)
