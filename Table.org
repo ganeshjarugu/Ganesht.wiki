@@ -1,0 +1,10 @@
+
+Below are the applications should configure in PVISSAPP servers via CHEF.
+
+
+| *Tool Name*  |   *Path*     |
+
+| Git  | C:\Program Files  |
+| Google Chrome  | C:\Program Files (x86)  |
+| CHEF DK | C:\ |
+| Notepad++ | C:\Program Files  |
