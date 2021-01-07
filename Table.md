@@ -29,16 +29,24 @@ For PVISSAPP server access we have to raise access manager request for the below
 
 ###  Applications installed on PVISSAPP servers
 
-Below are the applications configured in PVISSAPP servers via CHEF and installation document [link](https://github.dev.global.tesco.org/InStoreServer/ISS_DevOps/blob/master/Flowcharts/PVISSAPP%20Servers%20installing%20apps%20via%20chef%20.docx)
+Below are the applications configured in PVISSAPP servers via CHEF and refer the installation document [link](https://github.dev.global.tesco.org/InStoreServer/ISS_DevOps/blob/master/Flowcharts/PVISSAPP%20Servers%20installing%20apps%20via%20chef%20.docx).
 
-![PVISSAPP server tools list](https://github.dev.global.tesco.org/InStoreServer/ISS_DevOps/blob/master/Flowcharts/PVISSAPP%20server%20Tools%20List.PNG)
+| Application Name | Path | 
+| --- | :-- | 
+| GIT | C:\Program Files |
+| Google Chrome | C:\Program Files (x86) |
+| CHEF DK | C:\ | 
+| Notepad++ | C:\Program Files | 
+| JRE_1.8 | C:\Program Files | 
 
 ### Build of PVISSAPP servers
 
 The building of PVISAPP servers will be done by raising a request to server team with all required details.
 
-Sample Build Template Link
+Refer the sample Build Template [Link](https://github.dev.global.tesco.org/InStoreServer/ISS_DevOps/blob/master/Flowcharts/PVISSAPP%20Servers-%20New%20Build%20Sheet%20Template.xlsx).
 
 ### Configuration of PVISSAPP server as Jenkins node
 
-Link for the document of PVISSAPP server configuration
+[Link](https://github.dev.global.tesco.org/InStoreServer/ISS_DevOps/blob/master/Flowcharts/Configuring%20PVISSAPP%20server%20as%20Jenkins%20slave.docx) for the document of PVISSAPP server configuration as a Jenkins node.
+
+
