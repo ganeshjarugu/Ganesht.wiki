@@ -4,7 +4,7 @@ For PVISSAPP server access we have to raise access manager request for the below
 
 *2. GG-UK-TescoGlobal-InstoreMigration Server services Line2*
 
-Below are the applications should configure in PVISSAPP servers via CHEF.
+Below are the applications configured in PVISSAPP servers via CHEF.
 
 
 | *Tool Name*  |   *Path*     |
