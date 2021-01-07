@@ -38,3 +38,4 @@ Below are the applications configured in PVISSAPP servers via CHEF.
 | Google Chrome  | C:\Program Files (x86)  |
 | CHEF DK | C:\ |
 | Notepad++ | C:\Program Files  |
+| JRE_1.8 | C:\Program Files  |
