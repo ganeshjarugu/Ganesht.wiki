@@ -1,8 +1,33 @@
+*** Use of PVISSAPP server
+
+All the PVISS app servers working as a Node(Agent) for build the ISS server. Workspace has been created on the PVISS server when Jenkins job ran first time.
+Path for Workspace in PVISS server - C:\JenkinsWS011\workspace\
+
+*** PVISSAPP Server Details
+
+1. PVISSAPP00001UK.global.tesco.org
+
+1. PVISSAPP00002UK.global.tesco.org
+
+1. PVISSAPP00003UK.global.tesco.org
+
+1. PVISSAPP00004UK.global.tesco.org
+
+1. PVISSAPP00005UK.global.tesco.org
+
+1. PVISSAPP00006UK.global.tesco.org
+
+1. PVISSAPP00007UK.global.tesco.org
+
+*** How to get access to PVISSAPP servers
+
 For PVISSAPP server access we have to raise access manager request for the below groups and *Roberts,Craig* will be the approver.
 
 *1. GG-UK-TescoGlobal-InstoreMigration Server services Line1*
 
 *2. GG-UK-TescoGlobal-InstoreMigration Server services Line2*
+
+*** Applications installed on PVISSAPP servers
 
 Below are the applications configured in PVISSAPP servers via CHEF.
 
